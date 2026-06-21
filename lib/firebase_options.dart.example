@@ -40,48 +40,48 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBNTs1o3K0y4rjMXHjbC-gp4WQUJfyyMj8',
-    appId: '1:627102778647:web:866b41131cf3a889a8e352',
-    messagingSenderId: '627102778647',
-    projectId: 'wheelwiz-38bc0',
-    authDomain: 'wheelwiz-38bc0.firebaseapp.com',
-    storageBucket: 'wheelwiz-38bc0.appspot.com',
-    measurementId: 'G-6CQJHW099K',
+    apiKey: 'YOUR_WEB_API_KEY',
+    appId: 'YOUR_WEB_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    authDomain: 'YOUR_AUTH_DOMAIN',
+    storageBucket: 'YOUR_STORAGE_BUCKET',
+    measurementId: 'YOUR_MEASUREMENT_ID',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBqR8rQpR9HgpX5u1k37uCritVBj9upB5o',
-    appId: '1:627102778647:android:a174485354903702a8e352',
-    messagingSenderId: '627102778647',
-    projectId: 'wheelwiz-38bc0',
-    storageBucket: 'wheelwiz-38bc0.appspot.com',
+    apiKey: 'YOUR_ANDROID_API_KEY',
+    appId: 'YOUR_ANDROID_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_STORAGE_BUCKET',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyADICEoSWH1vMj2Exf-kQhmpLm6kq-S7Ag',
-    appId: '1:627102778647:ios:f54776250cbba974a8e352',
-    messagingSenderId: '627102778647',
-    projectId: 'wheelwiz-38bc0',
-    storageBucket: 'wheelwiz-38bc0.appspot.com',
+    apiKey: 'YOUR_IOS_API_KEY',
+    appId: 'YOUR_IOS_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_STORAGE_BUCKET',
     iosBundleId: 'com.example.innowah',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyADICEoSWH1vMj2Exf-kQhmpLm6kq-S7Ag',
-    appId: '1:627102778647:ios:f54776250cbba974a8e352',
-    messagingSenderId: '627102778647',
-    projectId: 'wheelwiz-38bc0',
-    storageBucket: 'wheelwiz-38bc0.appspot.com',
+    apiKey: 'YOUR_MACOS_API_KEY',
+    appId: 'YOUR_MACOS_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_STORAGE_BUCKET',
     iosBundleId: 'com.example.innowah',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBNTs1o3K0y4rjMXHjbC-gp4WQUJfyyMj8',
-    appId: '1:627102778647:web:81df99dd603295a9a8e352',
-    messagingSenderId: '627102778647',
-    projectId: 'wheelwiz-38bc0',
-    authDomain: 'wheelwiz-38bc0.firebaseapp.com',
-    storageBucket: 'wheelwiz-38bc0.appspot.com',
-    measurementId: 'G-YW64YSL3C3',
+    apiKey: 'YOUR_WINDOWS_API_KEY',
+    appId: 'YOUR_WINDOWS_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    authDomain: 'YOUR_AUTH_DOMAIN',
+    storageBucket: 'YOUR_STORAGE_BUCKET',
+    measurementId: 'YOUR_MEASUREMENT_ID',
   );
 }
